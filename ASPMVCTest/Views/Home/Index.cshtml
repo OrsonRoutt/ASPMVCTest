@@ -1,0 +1,22 @@
+﻿@model IndexViewModel
+<form asp-controller="Home" asp-action="Index" method="post">
+        <div>
+            <label asp-for="Lhs"></label>
+            <input type="number" asp-for="Lhs" />
+        </div>
+        <div>
+            <label asp-for="Rhs"></label>
+            <input type="number" asp-for="Rhs" />
+        </div>
+        <div>
+            <label asp-for="Op"></label>
+            <select asp-for="Op" asp-items="Html.GetEnumSelectList<Operation>()"></select>
+        </div>
+        <div>
+            <label asp-for="Result"></label>
+            <input type="number" disabled="disabled" asp-for="Result" />
+        </div>
+        <div>
+            <input type="submit" value="Submit" asp-action="Index" />
+        </div>
+</form>
